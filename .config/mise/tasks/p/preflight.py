@@ -4,7 +4,7 @@
 # dependencies = []
 # ///
 # MISE description="Run the release.yml pack checks locally: tests, bundled bindings, smoke"
-# MISE tools={uv="latest", python="3.14"}
+# MISE tools={uv="latest", python="latest"}
 
 import glob
 import os

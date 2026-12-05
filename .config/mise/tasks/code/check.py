@@ -4,7 +4,7 @@
 # dependencies = []
 # ///
 # MISE description="Run tsc to check for type errors in the project"
-# MISE tools={uv="latest", python="3.14"}
+# MISE tools={uv="latest", python="latest"}
 
 import os
 import subprocess

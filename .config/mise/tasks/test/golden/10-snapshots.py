@@ -4,7 +4,7 @@
 # dependencies = []
 # ///
 # MISE description="Compare the resolved config and the lint output with the golden snapshots"
-# MISE tools={uv="latest", python="3.14"}
+# MISE tools={uv="latest", python="latest"}
 
 # USAGE flag "--update" help="write the snapshots again from the current output"
 

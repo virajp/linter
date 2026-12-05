@@ -4,7 +4,7 @@
 # dependencies = []
 # ///
 # MISE description="Upgrade the dependencies to latest, with the holds of the dependency policy"
-# MISE tools={uv="latest", python="3.14"}
+# MISE tools={uv="latest", python="latest"}
 
 import os
 import subprocess

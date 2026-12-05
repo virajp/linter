@@ -4,7 +4,7 @@
 # dependencies = []
 # ///
 # MISE description="Run all tests (unit + integration)"
-# MISE tools={uv="latest", python="3.14"}
+# MISE tools={uv="latest", python="latest"}
 
 import os
 import subprocess
