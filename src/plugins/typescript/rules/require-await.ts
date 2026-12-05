@@ -145,7 +145,7 @@ export default createRule({
         // then we can change it to `Generator<T>`.
         if (
           node.returnType?.typeAnnotation.type
-            === AST_NODE_TYPES.TSTypeReference
+          === AST_NODE_TYPES.TSTypeReference
         ) {
           if (scopeInfo.isGen) {
             if (hasTypeName(node.returnType.typeAnnotation, "AsyncGenerator")) {

@@ -6,13 +6,13 @@ import type {
   OkParseResult,
   ParseResult,
 } from "@eslint/core";
-import {
-  parseForESLint,
-  visitorKeys,
-} from "@html-eslint/parser";
 import type {
   HTMLProgram,
   ParserOptions,
+} from "@html-eslint/parser";
+import {
+  parseForESLint,
+  visitorKeys,
 } from "@html-eslint/parser";
 import type { CommentContent } from "@html-eslint/types";
 import { createHTMLSourceCode } from "./html-source-code.js";

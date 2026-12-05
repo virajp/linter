@@ -742,8 +742,8 @@ function create(context: RuleContext): RuleListener {
         for (let i = 1; i < leadingComments.length; i++) {
           if (
             leadingComments[i]!.loc.start.line
-                - leadingComments[i - 1]!.loc.end.line
-              > 1
+              - leadingComments[i - 1]!.loc.end.line
+            > 1
           ) {
             return false;
           }

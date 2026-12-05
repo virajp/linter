@@ -338,10 +338,10 @@ function buildFixFlowToBlock(node: AST.YAMLFlowMapping, context: RuleContext) {
       const colonToken = sourceCode.getTokenAfter(pair.key!, isColon)!;
       if (
         colonToken.range[1]
-          === sourceCode.getTokenAfter(colonToken, {
-            includeComments: true,
-          })!
-            .range[0]
+        === sourceCode.getTokenAfter(colonToken, {
+          includeComments: true,
+        })!
+          .range[0]
       ) {
         yield fixer.insertTextAfter(colonToken, " ");
       }

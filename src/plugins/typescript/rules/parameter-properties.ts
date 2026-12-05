@@ -158,7 +158,7 @@ export default createRule<Options, MessageIds>({
 
       return (
         context.sourceCode.getText(classProperty.typeAnnotation)
-          === context.sourceCode.getText(constructorParameter.typeAnnotation)
+        === context.sourceCode.getText(constructorParameter.typeAnnotation)
       );
     }
 

@@ -1,10 +1,10 @@
 // Ported from @html-eslint/eslint-plugin v0.68.0 (MIT), lib/rules/id-naming-convention.js.
+import type { IdNamingConventionOptions } from "@html-eslint/core";
 import {
   ID_NAMING_CONVENTION_MESSAGE_IDS,
   ID_NAMING_CONVENTIONS,
   idNamingConvention,
 } from "@html-eslint/core";
-import type { IdNamingConventionOptions } from "@html-eslint/core";
 import type {
   ScriptTag,
   StyleTag,

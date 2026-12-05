@@ -1,9 +1,9 @@
 // Ported from @html-eslint/eslint-plugin v0.68.0 (MIT), lib/rules/no-restricted-tags.js.
+import type { NoRestrictedTagsOptions } from "@html-eslint/core";
 import {
   NO_RESTRICTED_TAGS_MESSAGE_IDS,
   noRestrictedTags,
 } from "@html-eslint/core";
-import type { NoRestrictedTagsOptions } from "@html-eslint/core";
 import type {
   ScriptTag,
   StyleTag,

@@ -43,7 +43,7 @@ export default createRule("file-extension", {
         const actual = path.extname(filename);
         if (
           (caseSensitive ? actual : actual.toLocaleLowerCase())
-            === `.${expected}`
+          === `.${expected}`
         ) {
           return;
         }

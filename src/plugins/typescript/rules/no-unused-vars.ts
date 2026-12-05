@@ -521,7 +521,7 @@ export default createRule<Options, MessageIds>({
       // If node is the only non-whitespace on its line(s), remove full line(s)
       if (
         sourceCode.getText(node)
-          === sourceCode.text.slice(lineRangeStart, lineRangeEnd).trim()
+        === sourceCode.text.slice(lineRangeStart, lineRangeEnd).trim()
       ) {
         return fixer.removeRange([lineRangeStart, lineRangeEnd]);
       }

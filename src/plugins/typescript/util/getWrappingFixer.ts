@@ -200,11 +200,11 @@ function isMissingSemicolonBefore(
         if (
           statementIndex > 0
           && ESLintUtils
-              .nullThrows(
-                sourceCode.getLastToken(previousStatement),
-                "Mismatched semicolon and block",
-              )
-              .value !== ";"
+            .nullThrows(
+              sourceCode.getLastToken(previousStatement),
+              "Mismatched semicolon and block",
+            )
+            .value !== ";"
         ) {
           return true;
         }
