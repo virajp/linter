@@ -1,9 +1,9 @@
 // Ported from eslint-plugin-yml v3.10.0 (MIT), src/rules/plain-scalar.ts.
+import type { AST } from "yaml-eslint-parser";
 import {
   getStaticYAMLValue,
   parseForESLint,
 } from "yaml-eslint-parser";
-import type { AST } from "yaml-eslint-parser";
 import { createRule } from "../utils/index.js";
 
 const SYMBOLS = new Set([

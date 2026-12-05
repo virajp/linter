@@ -1,9 +1,9 @@
 // Ported from @html-eslint/eslint-plugin v0.68.0 (MIT), lib/rules/no-restricted-attrs.js.
+import type { NoRestrictedAttrsOptions } from "@html-eslint/core";
 import {
   NO_RESTRICTED_ATTRS_MESSAGE_IDS,
   noRestrictedAttrs,
 } from "@html-eslint/core";
-import type { NoRestrictedAttrsOptions } from "@html-eslint/core";
 import type {
   ScriptTag,
   StyleTag,

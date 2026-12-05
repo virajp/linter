@@ -8,10 +8,10 @@ import type {
   OkParseResult,
   ParseResult,
 } from "@eslint/core";
-import { parseTOML } from "toml-eslint-parser";
-import { VisitorKeys } from "toml-eslint-parser";
 import type { AST } from "toml-eslint-parser";
 import type { TOMLVersionOption } from "toml-eslint-parser";
+import { parseTOML } from "toml-eslint-parser";
+import { VisitorKeys } from "toml-eslint-parser";
 import { TOMLSourceCode } from "./toml-source-code.js";
 
 /**

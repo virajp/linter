@@ -459,7 +459,7 @@ export default createRule("prefer-object-class-list", {
             }
             if (
               element.array.elements[element.array.elements.length - 1]
-                !== element.node
+              !== element.node
             ) {
               // not last
               text += ",";
@@ -716,7 +716,7 @@ export default createRule("prefer-object-class-list", {
                     // concat string
                     if (
                       sourceCode.text[beforeElement.range[0]]
-                        !== sourceCode.text[afterElement.range[0]]
+                      !== sourceCode.text[afterElement.range[0]]
                     ) {
                       // quote mismatch...
                       const targetIsBefore = sourceCode.text[beforeElement.range[0]] === "'";

@@ -8,9 +8,9 @@ import type {
   OkParseResult,
   ParseResult,
 } from "@eslint/core";
+import type { AST } from "yaml-eslint-parser";
 import { parseYAML } from "yaml-eslint-parser";
 import { VisitorKeys } from "yaml-eslint-parser";
-import type { AST } from "yaml-eslint-parser";
 import { YAMLSourceCode } from "./yaml-source-code.js";
 
 /**

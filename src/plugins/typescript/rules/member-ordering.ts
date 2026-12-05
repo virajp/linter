@@ -53,10 +53,7 @@ type MemberScope = "abstract" | "instance" | "static";
 type Accessibility = "#private" | TSESTree.Accessibility;
 
 type BaseMemberType =
-  | `${Accessibility}-${Exclude<
-    MemberKind,
-    "readonly-signature" | "signature" | "static-initialization"
-  >}`
+  | `${Accessibility}-${Exclude<MemberKind, "readonly-signature" | "signature" | "static-initialization">}`
   | `${Accessibility}-${MemberScope}-${NonCallableMemberKind}`
   | `${Accessibility}-decorated-${DecoratedMemberKind}`
   | `${MemberScope}-${NonCallableMemberKind}`
@@ -1063,7 +1060,7 @@ export default createRule<Options, MessageIds>({
       // have the correct optionality
       if (
         isMemberOptional(members[0]!)
-          !== (optionalityOrder === "optional-first")
+        !== (optionalityOrder === "optional-first")
       ) {
         report(members[0]!);
         return false;
@@ -1072,7 +1069,7 @@ export default createRule<Options, MessageIds>({
       for (let i = switchIndex + 1; i < members.length; i++) {
         if (
           isMemberOptional(members[i]!)
-            !== isMemberOptional(members[switchIndex]!)
+          !== isMemberOptional(members[switchIndex]!)
         ) {
           report(members[switchIndex]!);
           return false;

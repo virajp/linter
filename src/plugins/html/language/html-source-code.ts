@@ -1,19 +1,19 @@
 // Ported from @html-eslint/eslint-plugin v0.68.0 (MIT), lib/languages/html-source-code.js.
 import type { TraversalStep } from "@eslint/core";
+import type {
+  DirectiveType,
+  SourceLocation,
+} from "@eslint/plugin-kit";
 import {
   ConfigCommentParser,
   Directive,
   TextSourceCodeBase,
 } from "@eslint/plugin-kit";
 import type {
-  DirectiveType,
-  SourceLocation,
-} from "@eslint/plugin-kit";
-import { visitorKeys } from "@html-eslint/parser";
-import type {
   HTMLComment,
   HTMLProgram,
 } from "@html-eslint/parser";
+import { visitorKeys } from "@html-eslint/parser";
 import type {
   AnyHTMLNode,
   CommentContent,

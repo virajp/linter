@@ -1,9 +1,9 @@
 // Ported from @html-eslint/eslint-plugin v0.68.0 (MIT), lib/rules/utils/template-literal.js.
+import type { TemplateHTMLVisitor } from "@html-eslint/template-parser";
 import {
   parse,
   traverse,
 } from "@html-eslint/template-parser";
-import type { TemplateHTMLVisitor } from "@html-eslint/template-parser";
 import type { TemplateLiteral } from "@html-eslint/types";
 import type {
   AnyToken,

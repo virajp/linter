@@ -264,10 +264,10 @@ export default createRule<Options, MessageIds>({
             const format = descriptionFormats.get(fullDirective);
             if (
               getStringLength(description.trim())
-                < nullThrows(
-                  minimumDescriptionLength,
-                  "Expected minimumDescriptionLength to be set",
-                )
+              < nullThrows(
+                minimumDescriptionLength,
+                "Expected minimumDescriptionLength to be set",
+              )
             ) {
               context.report({
                 node: comment,

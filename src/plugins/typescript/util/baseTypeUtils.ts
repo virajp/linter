@@ -5,11 +5,11 @@ import type {
   Type,
 } from "typescript";
 
+import * as tsutils from "ts-api-utils";
 import {
   isObjectFlagSet,
   isObjectType,
 } from "ts-api-utils";
-import * as tsutils from "ts-api-utils";
 import * as ts from "typescript";
 
 function getBaseTypesForType(

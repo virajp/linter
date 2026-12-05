@@ -381,7 +381,7 @@ function getReportDescriptor(
   let useSuggestionFixer: boolean;
   if (
     options.allowPotentiallyUnsafeFixesThatModifyTheReturnTypeIKnowWhatImDoing
-      === true
+    === true
   ) {
     // user has opted-in to the unsafe behavior
     useSuggestionFixer = false;
@@ -822,7 +822,7 @@ export function analyzeChain(
             .some(
               (operand) =>
                 operand.comparisonType
-                  === NullishComparisonType.StrictEqualUndefined,
+                === NullishComparisonType.StrictEqualUndefined,
             )
         ) {
           // For OR chains that contain a `=== undefined` guard anywhere,

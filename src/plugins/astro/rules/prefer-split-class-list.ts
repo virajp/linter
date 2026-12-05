@@ -5,8 +5,8 @@ import {
   ReferenceTracker,
 } from "@eslint-community/eslint-utils";
 import { getPropertyName } from "@eslint-community/eslint-utils";
-import { AST_NODE_TYPES } from "@typescript-eslint/types";
 import type { TSESTree } from "@typescript-eslint/types";
+import { AST_NODE_TYPES } from "@typescript-eslint/types";
 import type { AST } from "astro-eslint-parser";
 import type { Rule } from "eslint";
 import type { RuleModule } from "../types.js";

@@ -1,6 +1,6 @@
 // Ported from eslint-plugin-astro v3.2.1 (MIT), src/utils/resolve-parser/index.ts.
-import * as typescriptESLintParser from "@typescript-eslint/parser";
 import type { parseForESLint } from "@typescript-eslint/parser";
+import * as typescriptESLintParser from "@typescript-eslint/parser";
 import { getEspree } from "./espree.js";
 import { requireUserLocal } from "./require-user.js";
 

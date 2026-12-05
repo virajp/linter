@@ -448,7 +448,7 @@ export default createRule<Options, MessageIds>({
         // it is fixable if we check for both null and undefined, or not if neither
         if (
           hasUndefinedCheckWithoutTruthinessCheck
-            === hasNullCheckWithoutTruthinessCheck
+          === hasNullCheckWithoutTruthinessCheck
         ) {
           return hasUndefinedCheckWithoutTruthinessCheck;
         }
