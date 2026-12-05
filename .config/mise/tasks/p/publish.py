@@ -4,7 +4,7 @@
 # dependencies = []
 # ///
 # MISE description="Publish to npm from this machine (fallback; prefer CI/OIDC release)"
-# MISE tools={uv="latest", python="3.14"}
+# MISE tools={uv="latest", python="latest"}
 
 # USAGE flag "--dry-run" help="Validate the publish without uploading"
 

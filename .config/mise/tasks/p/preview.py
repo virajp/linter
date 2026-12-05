@@ -5,7 +5,7 @@
 # ///
 # MISE description="Preview the tarball"
 # MISE depends=["p:test"]
-# MISE tools={uv="latest", python="3.14"}
+# MISE tools={uv="latest", python="latest"}
 
 import os
 import subprocess
