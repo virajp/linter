@@ -21,3 +21,5 @@ projects = [ "linter" ]
 [tools.claude]
 [tools.node]
 projects = [ "linter" ]
+
+[tools.python]
