@@ -3,7 +3,6 @@
 # is missing, and the next sync keeps your version. The shared variables are
 # in .config/mise.toml.
 [settings]
-npm.package_manager = "pnpm"
 raw = true
 status.missing_tools = "always"
 task.disable_spec_from_run_scripts = true
