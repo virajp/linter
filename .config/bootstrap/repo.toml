@@ -1,9 +1,9 @@
 # The bootstrap commit of the last sync. The sync writes it.
-bootstrap_commit = "8d8b85bf3e016ccfb38ce4eaacd2c65602940e48"
+bootstrap_commit = "9afb7e4d1f62c2ec273d9ae030e084ce4f37c165"
 core_branches = [ "main" ]
 environments = [ "dev", "ci" ]
 # The values of bootstrap for this repository. See docs/sync/index.md of bootstrap.
-format = 3
+format = 4
 product_name = "linter"
 repo_name = "linter"
 repo_url = "https://github.com/virajp/linter"
@@ -22,3 +22,6 @@ tag = "v{version}"
 type = "tag"
 version = "package.json"
 workflow = "release.yml"
+
+[migrations]
+keep = [ "M43-old-task-name" ]

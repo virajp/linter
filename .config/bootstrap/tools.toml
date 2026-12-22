@@ -1,5 +1,5 @@
 # The tools of bootstrap for this repository, and their values. See docs/sync/index.md of bootstrap.
-format = 3
+format = 4
 
 [tools.vscode]
 [tools.mise.code_files]
@@ -23,3 +23,8 @@ projects = [ "linter" ]
 projects = [ "linter" ]
 
 [tools.python]
+
+[tools.virajp-plugins]
+
+[overrides.mise_env.dev.settings.npm]
+package_manager = "pnpm"

@@ -360,3 +360,7 @@ brag-output/work/frames/
 gitleaks-report.*
 grype-report.*
 sbom.*
+docs/memory/handoff/
+docs/memory/doctor/
+docs/memory/runs/
+!docs/plans/**/*.log

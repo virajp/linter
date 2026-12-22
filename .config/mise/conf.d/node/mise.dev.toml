@@ -11,12 +11,13 @@ tools = true
 [settings.node]
 compile = false
 [settings.npm]
-package_manager = "aube"
+package_manager = "pnpm" # override: .config/bootstrap/tools.toml
 
 [tools]
 [tools.node]
 version = "lts"
 [tools."npm:typescript"]
+depends = [ "node" ]
 version = "latest"
 [tools."npm:typescript-language-server"]
 version = "latest"
