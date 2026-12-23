@@ -143,6 +143,7 @@ git	.gitignore	{"kind":"item","path":[],"value":"**/android/app/debug/"}
 git	.gitignore	{"kind":"item","path":[],"value":"**/android/app/profile/"}
 git	.gitignore	{"kind":"item","path":[],"value":"**/android/app/release/"}
 git	.gitignore	{"kind":"item","path":[],"value":"**/android/build/"}
+git	.gitignore	{"kind":"item","path":[],"value":"**/brag-output*/"}
 git	.gitignore	{"kind":"item","path":[],"value":"**/doc/api/"}
 git	.gitignore	{"kind":"item","path":[],"value":"**/generated_plugin_registrant.dart"}
 git	.gitignore	{"kind":"item","path":[],"value":"**/ios/.symlinks/"}
@@ -309,7 +310,6 @@ git	.gitignore	{"kind":"item","path":[],"value":"app.*.map.json"}
 git	.gitignore	{"kind":"item","path":[],"value":"app.*.symbols"}
 git	.gitignore	{"kind":"item","path":[],"value":"bin/"}
 git	.gitignore	{"kind":"item","path":[],"value":"bower_components/"}
-git	.gitignore	{"kind":"item","path":[],"value":"brag-output/work/frames/"}
 git	.gitignore	{"kind":"item","path":[],"value":"build/"}
 git	.gitignore	{"kind":"item","path":[],"value":"captures/"}
 git	.gitignore	{"kind":"item","path":[],"value":"crash.*.log"}
@@ -383,7 +383,9 @@ mise	.config/mise/tasks/git/worktree/list.py
 mise	.config/mise/tasks/git/worktree/setup.py
 mise	.config/mise/tasks/setup/_default.py
 mise	.config/mise/tasks/setup/configs/_default.py
+mise	.config/mise/tasks/setup/deps/_default.py
 mise	.config/mise/tasks/setup/mise.py
+mise	.config/mise/tasks/setup/secrets/_default.py
 mise	.config/mise/tasks/test/_default.py
 mise	.config/mise/tasks/test/e2e/_default.py
 mise	.config/mise/tasks/test/golden/_default.py
