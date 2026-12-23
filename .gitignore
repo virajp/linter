@@ -356,7 +356,6 @@ Secrets.xcconfig
 **/.pulumi/backups/
 **/.pulumi/history/
 /entities.json
-brag-output/work/frames/
 gitleaks-report.*
 grype-report.*
 sbom.*
@@ -364,3 +363,4 @@ docs/memory/handoff/
 docs/memory/doctor/
 docs/memory/runs/
 !docs/plans/**/*.log
+**/brag-output*/
