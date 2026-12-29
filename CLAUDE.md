@@ -142,6 +142,11 @@ package that brings peer ranges or a conflicting tree into
   `auditConfig.ignoreGhsas` in `pnpm-workspace.yaml` (`pnpm audit`). The
   "Known Vulnerabilities" section of `readme.md` records each one. Keep the
   four in sync.
+- `overrides` in `pnpm-workspace.yaml` replaces `uri-js` with `fast-uri`,
+  because `uri-js` has advisories with no fixed version. `ajv` 6 gets it through
+  `eslint`, so the tarball bundles `fast-uri` in the folder `uri-js`. Keep
+  `fast-uri` at 4.x: `ajv` 6 permits `^4.2.2`, and `npm ci` of a consumer fails
+  when the version is not in that range.
 
 ## Commands
 

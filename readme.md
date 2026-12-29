@@ -204,9 +204,13 @@ pulls them in. `osv-scanner` ignores them through
 `auditConfig.ignoreGhsas` in [`pnpm-workspace.yaml`](./pnpm-workspace.yaml).
 Remove an entry from all three places when its fix can install.
 
-| Advisory                                                                 | Severity | Package         | Path                                                      | Reason                                                                                    |
-| ------------------------------------------------------------------------ | -------- | --------------- | --------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| [GHSA-238p-pmpm-9mq7](https://github.com/advisories/GHSA-238p-pmpm-9mq7) | Low      | `katex` <0.18.2 | `@eslint/markdown` > `micromark-extension-math` > `katex` | `micromark-extension-math` 3.1.0 (latest) requires `katex ^0.16.0`. The fix is in 0.18.2. |
+Only Snyk reports CVE-2026-138148, so the three files have no entry for it. Run
+`mise run p:upgrade` when `picomatch` publishes the fix, then remove its row.
+
+| Advisory                                                                    | Severity | Package             | Path                                                                | Reason                                                                                              |
+| --------------------------------------------------------------------------- | -------- | ------------------- | ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| [GHSA-238p-pmpm-9mq7](https://github.com/advisories/GHSA-238p-pmpm-9mq7)    | Low      | `katex` <0.18.2     | `@eslint/markdown` > `micromark-extension-math` > `katex`           | `micromark-extension-math` 3.1.0 (latest) requires `katex ^0.16.0`. The fix is in 0.18.2.           |
+| [CVE-2026-138148](https://security.snyk.io/vuln/SNYK-JS-PICOMATCH-23050693) | Medium   | `picomatch` <=4.0.7 | `@typescript-eslint/typescript-estree` > `tinyglobby` > `picomatch` | 4.0.7 is the latest version. The fix is on the main branch of `picomatch`, but it is not published. |
 
 ## License
 

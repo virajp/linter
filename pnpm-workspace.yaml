@@ -29,3 +29,11 @@ supportedArchitectures:
 # Pinned in-repo so CI matches local dev; CI otherwise falls back to pnpm's
 # stricter 24h default and rejects freshly-released pinned deps.
 minimumReleaseAge: 600
+
+# ajv 6 (through eslint) depends on uri-js, which has no fixed version for
+# CVE-2026-93690, CVE-2026-93751 and CVE-2026-103387, and is not maintained.
+# fast-uri has the same API, and ajv 8 uses it. Keep it at a version that the
+# range of ajv 6 (uri-js ^4.2.2) permits: with fast-uri 3, npm ci fails for the
+# users of the tarball. Remove this override when ajv 6 is gone.
+overrides:
+  uri-js: npm:fast-uri@^4.2.4
