@@ -352,6 +352,8 @@ git	.gitignore	{"kind":"item","path":[],"value":"sbom.*"}
 git	.gitignore	{"kind":"item","path":[],"value":"vite.config.js.timestamp-*"}
 git	.gitignore	{"kind":"item","path":[],"value":"vite.config.ts.timestamp-*"}
 git	.gitignore	{"kind":"item","path":[],"value":"xcuserdata/"}
+github	.claude/skills/github-actions/SKILL.md
+github	.claude/skills/github-actions/references/conventions.md
 github	.config/mise/conf.d/github/mise.ci.toml
 github	.config/mise/conf.d/github/mise.dev.toml
 github	.config/mise/tasks/code/lint/07-pinact.py
