@@ -1,5 +1,5 @@
 # The bootstrap commit of the last sync. The sync writes it.
-bootstrap_commit = "7b98ef86335c9cbc3534d50a572b5973a1174670"
+bootstrap_commit = "779c3cbea7d0043aeb5cd066304ef547a3bddb41"
 core_branches = [ "main" ]
 environments = [ "dev", "ci" ]
 # The values of bootstrap for this repository. See docs/sync/index.md of bootstrap.
